@@ -1,0 +1,5142 @@
+{
+ "fecha": "2026-12-15",
+ "actualizado": "2026-12-15T03:33:16-03:00",
+ "opciones": [
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 3596.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos_valija_sin_confirmar": 0,
+   "desglose": {
+    "desde_san_pablo": 2539.0,
+    "buenos_aires_san_pablo": 1057.0
+   },
+   "ignav_ids": [
+    "7120b145385ef558adc05a0a50d5cd9e",
+    "2f52200640c8d1dec86d962c42a9a1d8"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T23:15",
+     "regreso": "2027-10-01T17:25"
+    },
+    "corto": {
+     "origen": "EZE",
+     "destino": "GRU",
+     "salida": "2027-09-09T16:35",
+     "regreso": "2027-10-02T11:35"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air Canada",
+      "American",
+      "JAL"
+     ],
+     "ruta": [
+      "EZE",
+      "GRU",
+      "DFW",
+      "HND"
+     ],
+     "salida": "2027-09-09T16:35",
+     "llegada": "2027-09-11T15:20",
+     "escalas": 2,
+     "minutos": 2085,
+     "horas": 34.8,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 240,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "DFW",
+       "sale_de": null,
+       "minutos": 255,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air Canada",
+      "JAL",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "LAX",
+      "GRU",
+      "EZE"
+     ],
+     "salida": "2027-10-01T17:25",
+     "llegada": "2027-10-02T14:30",
+     "escalas": 2,
+     "minutos": 1985,
+     "horas": 33.1,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 150,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 365,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 1798,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 3596,
+   "por_persona_con_valijas": 1798,
+   "categoria": "✅ comprar",
+   "dias_en_japon": 20,
+   "confianza": "confirmado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 3596.0
+   },
+   "links_compra": [
+    {
+     "proveedor": "Japan Airlines",
+     "aerolinea": true,
+     "exacto": false,
+     "precio": 2539.0,
+     "alcance": "ida y vuelta",
+     "url": "https://book-i.jal.co.jp/JLInt/dyn/air/booking/availability?SITE=J019J019&LANGUAGE=GB&DEVICE_TYPE=DESKTOP&FLOW_MODE=REVENUE&PATTERN=2B&COUNTRY_SITE=JAL_AR_US&ENCT=2&DEPARTURE_DATE_1=202709090000&DEPARTURE_AREA_1=US_CM&DEPARTURE_LOCATION_1=GRU&ARRIVAL_AREA_1=JPN_CM&ARRIVAL_LOCATION_1=TYO&DEPARTURE_DATE_2=202710010000&DEPARTURE_AREA_2=JPN_CM&DEPARTURE_LOCATION_2=TYO&ARRIVAL_AREA_2=US_CM&ARRIVAL_LOCATION_2=GRU&CFF_1=1YE&NB_ADT=2&NB_YADT=&NB_CHD=0&NB_INF=0&SEARCH_CASSETTE_ID=&IS_FLEXIBLE=FALSE&DIRECT_NON_STOP=FALSE&SIMULTANEOUS_UPGRADE=&preferred_landing_page=passenger_details&tansel=VjJ8QUE5NjIsMUEySlBZQ0EtSkwxMSwxQTJKUFlDQV5KTDE2LDFBMkpQWUNBLUpMNTUwNCwxQTJKUFlDQXwyNTM4LjU2fFVTRHxGQzREQjBFRDI0Q0Y0NDFCQjM0OTI1MEM2OEM2NTk0Q3xKTHxXZWdvfFNFQVJDSHw%3D&ENC=AJlTBbZkqXABK76tbOv_uGJ1t2O5kF-B9MWtY94ciuhi02OceGF0VOAC1q2NLWX7i-Pxo8zePyzlfgRvkiijUydzKkzmP3p3tw&click_id=c9dfbfd85b154d7caffae23064ff3578&hid=eyJpZCI6InRiT3ZvZHp6OUtyQzNRM1M4dVVDd2N6NUxCMVRaMSIsIm8iOiI5NCJ9%3A1xdM5Y%3Ar8wwg_bR1LRpfHd8FBnrzIGwNQL1OXi3B_gKeoE3kLE",
+     "pasaje": "Desde San Pablo"
+    },
+    {
+     "proveedor": "Air Canada",
+     "aerolinea": true,
+     "exacto": false,
+     "precio": 1057.0,
+     "alcance": "ida y vuelta",
+     "url": "https://book.aircanada.com/pl/AConline/en/RedirectionServlet?tripType=R&numberOfAdults=2&numberOfYouth=0&numberOfChildren=0&numberOfInfants=0&numberOfInfantsOnSeat=0&language=EN&country=US&countryOfResidence=US&fromThirdParty=YES&org1=EZE&dest1=GRU&departure1=09%2F09%2F2027&org2=GRU&dest2=EZE&departure2=02%2F10%2F2027&AIRLINE_1_1=AC&B_DATE_1_1=202709091635&E_DATE_1_1=202709091915&B_LOCATION_1_1=EZE&E_LOCATION_1_1=GRU&FLIGHT_NUMBER_1_1=91&RBD_1_1=K&FARE_CLASS_1_1=KAZT34TG&FARE_BREAK_POINT_1_1=TRUE&FareBrand1=STANDARD&AIRLINE_2_1=AC&B_DATE_2_1=202710021135&E_DATE_2_1=202710021430&B_LOCATION_2_1=GRU&E_LOCATION_2_1=EZE&FLIGHT_NUMBER_2_1=90&RBD_2_1=K&FARE_CLASS_2_1=KAZT34TG&FARE_BREAK_POINT_2_1=TRUE&FareBrand2=STANDARD&AUTHORIZATION_ID=&isDynamic=true&FareRequest=YES&PRICING_MODE=0&thirdPartyID=0005101",
+     "pasaje": "Buenos Aires–San Pablo"
+    }
+   ],
+   "precio_confirmado": {
+    "total": 3596.0,
+    "fecha": "2026-12-15"
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 3596.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos_valija_sin_confirmar": 0,
+   "desglose": {
+    "buenos_aires_san_pablo": 1057.0,
+    "desde_san_pablo": 2539.0
+   },
+   "ignav_ids": [
+    "6f012e224f9857162ba7f6955d3113c9",
+    "2f52200640c8d1dec86d962c42a9a1d8"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T23:15",
+     "regreso": "2027-10-01T11:05"
+    },
+    "corto": {
+     "origen": "EZE",
+     "destino": "GRU",
+     "salida": "2027-09-09T16:35",
+     "regreso": "2027-10-02T11:35"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air Canada",
+      "American",
+      "JAL"
+     ],
+     "ruta": [
+      "EZE",
+      "GRU",
+      "DFW",
+      "HND"
+     ],
+     "salida": "2027-09-09T16:35",
+     "llegada": "2027-09-11T15:20",
+     "escalas": 2,
+     "minutos": 2085,
+     "horas": 34.8,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 240,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "DFW",
+       "sale_de": null,
+       "minutos": 255,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air Canada",
+      "American",
+      "JAL"
+     ],
+     "ruta": [
+      "HND",
+      "JFK",
+      "GRU",
+      "EZE"
+     ],
+     "salida": "2027-10-01T11:05",
+     "llegada": "2027-10-02T14:30",
+     "escalas": 2,
+     "minutos": 2365,
+     "horas": 39.4,
+     "paradas": [
+      {
+       "aeropuerto": "JFK",
+       "sale_de": null,
+       "minutos": 560,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 280,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 1798,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 3596,
+   "por_persona_con_valijas": 1798,
+   "categoria": "✅ comprar",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 3596.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 3599.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos_valija_sin_confirmar": 0,
+   "desglose": {
+    "buenos_aires_san_pablo": 1057.0,
+    "desde_san_pablo": 2542.0
+   },
+   "ignav_ids": [
+    "4d5799fa1cb60f91c41aae7a33c7666e",
+    "2f52200640c8d1dec86d962c42a9a1d8"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T23:15",
+     "regreso": "2027-10-01T17:20"
+    },
+    "corto": {
+     "origen": "EZE",
+     "destino": "GRU",
+     "salida": "2027-09-09T16:35",
+     "regreso": "2027-10-02T11:35"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air Canada",
+      "American",
+      "JAL"
+     ],
+     "ruta": [
+      "EZE",
+      "GRU",
+      "DFW",
+      "HND"
+     ],
+     "salida": "2027-09-09T16:35",
+     "llegada": "2027-09-11T15:20",
+     "escalas": 2,
+     "minutos": 2085,
+     "horas": 34.8,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 240,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "DFW",
+       "sale_de": null,
+       "minutos": 255,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air Canada",
+      "JAL",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "NRT",
+      "LAX",
+      "GRU",
+      "EZE"
+     ],
+     "salida": "2027-10-01T17:20",
+     "llegada": "2027-10-02T14:30",
+     "escalas": 2,
+     "minutos": 1990,
+     "horas": 33.2,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 170,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 365,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 1800,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 3599,
+   "por_persona_con_valijas": 1800,
+   "categoria": "✅ comprar",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 3599.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 3634.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos_valija_sin_confirmar": 0,
+   "desglose": {
+    "buenos_aires_san_pablo": 1095.0,
+    "desde_san_pablo": 2539.0
+   },
+   "ignav_ids": [
+    "b2fc908c2d081a13c7ddbff0c0a69b06",
+    "88cd2fc9fcc6450eb75e8fc1d72eacd4"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T22:30",
+     "regreso": "2027-10-01T17:25"
+    },
+    "corto": {
+     "origen": "AEP",
+     "destino": "GRU",
+     "salida": "2027-09-09T13:10",
+     "regreso": "2027-10-02T14:00"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "American",
+      "GOL",
+      "JAL"
+     ],
+     "ruta": [
+      "AEP",
+      "GRU",
+      "JFK",
+      "HND"
+     ],
+     "salida": "2027-09-09T13:10",
+     "llegada": "2027-09-11T16:40",
+     "escalas": 2,
+     "minutos": 2370,
+     "horas": 39.5,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 390,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "JFK",
+       "sale_de": null,
+       "minutos": 370,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "GOL",
+      "JAL",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "LAX",
+      "GRU",
+      "AEP"
+     ],
+     "salida": "2027-10-01T17:25",
+     "llegada": "2027-10-02T17:05",
+     "escalas": 2,
+     "minutos": 2140,
+     "horas": 35.7,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 150,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 510,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 1817,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 3634,
+   "por_persona_con_valijas": 1817,
+   "categoria": "✅ comprar",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4692.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 3634.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos_valija_sin_confirmar": 0,
+   "desglose": {
+    "buenos_aires_san_pablo": 1095.0,
+    "desde_san_pablo": 2539.0
+   },
+   "ignav_ids": [
+    "1015a5fd0b79651926e2a23632211e95",
+    "88cd2fc9fcc6450eb75e8fc1d72eacd4"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T22:30",
+     "regreso": "2027-10-01T11:05"
+    },
+    "corto": {
+     "origen": "AEP",
+     "destino": "GRU",
+     "salida": "2027-09-09T13:10",
+     "regreso": "2027-10-02T14:00"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "American",
+      "GOL",
+      "JAL"
+     ],
+     "ruta": [
+      "AEP",
+      "GRU",
+      "JFK",
+      "HND"
+     ],
+     "salida": "2027-09-09T13:10",
+     "llegada": "2027-09-11T16:40",
+     "escalas": 2,
+     "minutos": 2370,
+     "horas": 39.5,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 390,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "JFK",
+       "sale_de": null,
+       "minutos": 370,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "American",
+      "GOL",
+      "JAL"
+     ],
+     "ruta": [
+      "HND",
+      "JFK",
+      "GRU",
+      "AEP"
+     ],
+     "salida": "2027-10-01T11:05",
+     "llegada": "2027-10-02T17:05",
+     "escalas": 2,
+     "minutos": 2520,
+     "horas": 42.0,
+     "paradas": [
+      {
+       "aeropuerto": "JFK",
+       "sale_de": null,
+       "minutos": 560,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 425,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 1817,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 3634,
+   "por_persona_con_valijas": 1817,
+   "categoria": "✅ comprar",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 3634.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 3637.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos_valija_sin_confirmar": 0,
+   "desglose": {
+    "buenos_aires_san_pablo": 1095.0,
+    "desde_san_pablo": 2542.0
+   },
+   "ignav_ids": [
+    "2bc3549ae9a3d1542987f3cebd0a42e2",
+    "88cd2fc9fcc6450eb75e8fc1d72eacd4"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T22:30",
+     "regreso": "2027-10-01T17:20"
+    },
+    "corto": {
+     "origen": "AEP",
+     "destino": "GRU",
+     "salida": "2027-09-09T13:10",
+     "regreso": "2027-10-02T14:00"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "American",
+      "GOL",
+      "JAL"
+     ],
+     "ruta": [
+      "AEP",
+      "GRU",
+      "JFK",
+      "HND"
+     ],
+     "salida": "2027-09-09T13:10",
+     "llegada": "2027-09-11T16:40",
+     "escalas": 2,
+     "minutos": 2370,
+     "horas": 39.5,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 390,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "JFK",
+       "sale_de": null,
+       "minutos": 370,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "GOL",
+      "JAL",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "NRT",
+      "LAX",
+      "GRU",
+      "AEP"
+     ],
+     "salida": "2027-10-01T17:20",
+     "llegada": "2027-10-02T17:05",
+     "escalas": 2,
+     "minutos": 2145,
+     "horas": 35.8,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 170,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 510,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 1818,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 3637,
+   "por_persona_con_valijas": 1818,
+   "categoria": "✅ comprar",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4695.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 3670.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos_valija_sin_confirmar": 0,
+   "desglose": {
+    "buenos_aires_san_pablo": 1057.0,
+    "desde_san_pablo": 2613.0
+   },
+   "ignav_ids": [
+    "d7c98121e85c7b7c504f299ab44ae573",
+    "2f52200640c8d1dec86d962c42a9a1d8"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "NRT",
+     "salida": "2027-09-09T23:15",
+     "regreso": "2027-10-01T17:25"
+    },
+    "corto": {
+     "origen": "EZE",
+     "destino": "GRU",
+     "salida": "2027-09-09T16:35",
+     "regreso": "2027-10-02T11:35"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air Canada",
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "EZE",
+      "GRU",
+      "LAX",
+      "NRT"
+     ],
+     "salida": "2027-09-09T16:35",
+     "llegada": "2027-09-11T16:30",
+     "escalas": 2,
+     "minutos": 2155,
+     "horas": 35.9,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 240,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 360,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air Canada",
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "LAX",
+      "GRU",
+      "EZE"
+     ],
+     "salida": "2027-10-01T17:25",
+     "llegada": "2027-10-02T14:30",
+     "escalas": 2,
+     "minutos": 1985,
+     "horas": 33.1,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 150,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 365,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 1835,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 3670,
+   "por_persona_con_valijas": 1835,
+   "categoria": "✅ comprar",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 3670.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 3673.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos_valija_sin_confirmar": 0,
+   "desglose": {
+    "buenos_aires_san_pablo": 1057.0,
+    "desde_san_pablo": 2616.0
+   },
+   "ignav_ids": [
+    "4dd6ddfe193babdfbc9fe64131877a8f",
+    "2f52200640c8d1dec86d962c42a9a1d8"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "NRT",
+     "salida": "2027-09-09T23:15",
+     "regreso": "2027-10-01T17:20"
+    },
+    "corto": {
+     "origen": "EZE",
+     "destino": "GRU",
+     "salida": "2027-09-09T16:35",
+     "regreso": "2027-10-02T11:35"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air Canada",
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "EZE",
+      "GRU",
+      "LAX",
+      "NRT"
+     ],
+     "salida": "2027-09-09T16:35",
+     "llegada": "2027-09-11T16:30",
+     "escalas": 2,
+     "minutos": 2155,
+     "horas": 35.9,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 240,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 360,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air Canada",
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "NRT",
+      "LAX",
+      "GRU",
+      "EZE"
+     ],
+     "salida": "2027-10-01T17:20",
+     "llegada": "2027-10-02T14:30",
+     "escalas": 2,
+     "minutos": 1990,
+     "horas": 33.2,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 170,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 365,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 1836,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 3673,
+   "por_persona_con_valijas": 1836,
+   "categoria": "✅ comprar",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 3673.0
+   }
+  },
+  {
+   "tipo": "ida_y_vuelta",
+   "fuente": "ignav",
+   "ignav_id": "515bd7bff11820561dfd8def9cf3e8dd",
+   "precio_total": 4033.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos": [
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Peru"
+     ],
+     "ruta": [
+      "AEP",
+      "LIM",
+      "LAX",
+      "KIX"
+     ],
+     "salida": "2027-09-12T20:05",
+     "llegada": "2027-09-14T18:45",
+     "escalas": 2,
+     "horas": 34.7,
+     "minutos": 2080,
+     "paradas": [
+      {
+       "aeropuerto": "LIM",
+       "sale_de": null,
+       "minutos": 115,
+       "noche": true,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 430,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Group"
+     ],
+     "ruta": [
+      "KIX",
+      "LAX",
+      "SCL",
+      "EZE"
+     ],
+     "salida": "2027-10-04T17:45",
+     "llegada": "2027-10-05T10:30",
+     "escalas": 2,
+     "horas": 28.8,
+     "minutos": 1725,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 175,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "SCL",
+       "sale_de": null,
+       "minutos": 175,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 2016,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4033,
+   "por_persona_con_valijas": 2016,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4033.0
+   }
+  },
+  {
+   "tipo": "ida_y_vuelta",
+   "fuente": "ignav",
+   "ignav_id": "6f9b4a958da4c1bae6f1d0774fe4c483",
+   "precio_total": 4033.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos": [
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Group"
+     ],
+     "ruta": [
+      "EZE",
+      "SCL",
+      "LAX",
+      "KIX"
+     ],
+     "salida": "2027-09-12T19:20",
+     "llegada": "2027-09-14T18:45",
+     "escalas": 2,
+     "horas": 35.4,
+     "minutos": 2125,
+     "paradas": [
+      {
+       "aeropuerto": "SCL",
+       "sale_de": null,
+       "minutos": 109,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 495,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Group"
+     ],
+     "ruta": [
+      "KIX",
+      "LAX",
+      "SCL",
+      "EZE"
+     ],
+     "salida": "2027-10-04T17:45",
+     "llegada": "2027-10-05T10:30",
+     "escalas": 2,
+     "horas": 28.8,
+     "minutos": 1725,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 175,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "SCL",
+       "sale_de": null,
+       "minutos": 175,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 2016,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4033,
+   "por_persona_con_valijas": 2016,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4033.0
+   }
+  },
+  {
+   "tipo": "ida_y_vuelta",
+   "fuente": "ignav",
+   "ignav_id": "5746b8581694b53b6ac95ed8757db2ed",
+   "precio_total": 4033.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos": [
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Peru"
+     ],
+     "ruta": [
+      "AEP",
+      "LIM",
+      "LAX",
+      "KIX"
+     ],
+     "salida": "2027-09-12T20:05",
+     "llegada": "2027-09-14T18:45",
+     "escalas": 2,
+     "horas": 34.7,
+     "minutos": 2080,
+     "paradas": [
+      {
+       "aeropuerto": "LIM",
+       "sale_de": null,
+       "minutos": 115,
+       "noche": true,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 430,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Group"
+     ],
+     "ruta": [
+      "KIX",
+      "LAX",
+      "SCL",
+      "AEP"
+     ],
+     "salida": "2027-10-04T17:45",
+     "llegada": "2027-10-05T14:40",
+     "escalas": 2,
+     "horas": 32.9,
+     "minutos": 1975,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 175,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "SCL",
+       "sale_de": null,
+       "minutos": 413,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 2016,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4033,
+   "por_persona_con_valijas": 2016,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4033.0
+   }
+  },
+  {
+   "tipo": "ida_y_vuelta",
+   "fuente": "ignav",
+   "ignav_id": "5b35c463b09aaaa7c4b72c17c8526aa2",
+   "precio_total": 4033.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos": [
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Group"
+     ],
+     "ruta": [
+      "EZE",
+      "SCL",
+      "LAX",
+      "KIX"
+     ],
+     "salida": "2027-09-12T19:20",
+     "llegada": "2027-09-14T18:45",
+     "escalas": 2,
+     "horas": 35.4,
+     "minutos": 2125,
+     "paradas": [
+      {
+       "aeropuerto": "SCL",
+       "sale_de": null,
+       "minutos": 109,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 495,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Group"
+     ],
+     "ruta": [
+      "KIX",
+      "LAX",
+      "SCL",
+      "AEP"
+     ],
+     "salida": "2027-10-04T17:45",
+     "llegada": "2027-10-05T14:40",
+     "escalas": 2,
+     "horas": 32.9,
+     "minutos": 1975,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 175,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "SCL",
+       "sale_de": null,
+       "minutos": 413,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 2016,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4033,
+   "por_persona_con_valijas": 2016,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4033.0
+   }
+  },
+  {
+   "tipo": "ida_y_vuelta",
+   "fuente": "ignav",
+   "ignav_id": "866aec5335c6f393cf56bf148efe1313",
+   "precio_total": 4033.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos": [
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Peru"
+     ],
+     "ruta": [
+      "AEP",
+      "LIM",
+      "LAX",
+      "KIX"
+     ],
+     "salida": "2027-09-12T20:05",
+     "llegada": "2027-09-14T18:45",
+     "escalas": 2,
+     "horas": 34.7,
+     "minutos": 2080,
+     "paradas": [
+      {
+       "aeropuerto": "LIM",
+       "sale_de": null,
+       "minutos": 115,
+       "noche": true,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 430,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Peru"
+     ],
+     "ruta": [
+      "KIX",
+      "LAX",
+      "LIM",
+      "AEP"
+     ],
+     "salida": "2027-10-04T17:45",
+     "llegada": "2027-10-05T16:00",
+     "escalas": 2,
+     "horas": 34.2,
+     "minutos": 2055,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 565,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "LIM",
+       "sale_de": null,
+       "minutos": 85,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 2016,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4033,
+   "por_persona_con_valijas": 2016,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4033.0
+   }
+  },
+  {
+   "tipo": "ida_y_vuelta",
+   "fuente": "ignav",
+   "ignav_id": "b0be003f44a302a61bb2a8c604820e74",
+   "precio_total": 4033.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos": [
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Group"
+     ],
+     "ruta": [
+      "EZE",
+      "SCL",
+      "LAX",
+      "KIX"
+     ],
+     "salida": "2027-09-12T19:20",
+     "llegada": "2027-09-14T18:45",
+     "escalas": 2,
+     "horas": 35.4,
+     "minutos": 2125,
+     "paradas": [
+      {
+       "aeropuerto": "SCL",
+       "sale_de": null,
+       "minutos": 109,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 495,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Peru"
+     ],
+     "ruta": [
+      "KIX",
+      "LAX",
+      "LIM",
+      "AEP"
+     ],
+     "salida": "2027-10-04T17:45",
+     "llegada": "2027-10-05T16:00",
+     "escalas": 2,
+     "horas": 34.2,
+     "minutos": 2055,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 565,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "LIM",
+       "sale_de": null,
+       "minutos": 85,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 2016,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4033,
+   "por_persona_con_valijas": 2016,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4033.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 4141.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos_valija_sin_confirmar": 0,
+   "desglose": {
+    "buenos_aires_san_pablo": 1095.0,
+    "desde_san_pablo": 3046.0
+   },
+   "ignav_ids": [
+    "1cf08797483c6f69c1c897b437845707",
+    "88cd2fc9fcc6450eb75e8fc1d72eacd4"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "NRT",
+     "salida": "2027-09-09T20:30",
+     "regreso": "2027-10-01T17:25"
+    },
+    "corto": {
+     "origen": "AEP",
+     "destino": "GRU",
+     "salida": "2027-09-09T13:10",
+     "regreso": "2027-10-02T14:00"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "GOL",
+      "Qatar Airways For Latam Airlines Group"
+     ],
+     "ruta": [
+      "AEP",
+      "GRU",
+      "DOH",
+      "NRT"
+     ],
+     "salida": "2027-09-09T13:10",
+     "llegada": "2027-09-11T12:55",
+     "escalas": 2,
+     "minutos": 2145,
+     "horas": 35.8,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 270,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "DOH",
+       "sale_de": null,
+       "minutos": 225,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "GOL",
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "LAX",
+      "GRU",
+      "AEP"
+     ],
+     "salida": "2027-10-01T17:25",
+     "llegada": "2027-10-02T17:05",
+     "escalas": 2,
+     "minutos": 2140,
+     "horas": 35.7,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 150,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 510,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 2070,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4141,
+   "por_persona_con_valijas": 2070,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4141.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 4143.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos_valija_sin_confirmar": 0,
+   "desglose": {
+    "buenos_aires_san_pablo": 1095.0,
+    "desde_san_pablo": 3048.0
+   },
+   "ignav_ids": [
+    "da76a0e7a73e79f5367435288f687f61",
+    "88cd2fc9fcc6450eb75e8fc1d72eacd4"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "NRT",
+     "salida": "2027-09-09T20:30",
+     "regreso": "2027-10-01T17:20"
+    },
+    "corto": {
+     "origen": "AEP",
+     "destino": "GRU",
+     "salida": "2027-09-09T13:10",
+     "regreso": "2027-10-02T14:00"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "GOL",
+      "Qatar Airways For Latam Airlines Group"
+     ],
+     "ruta": [
+      "AEP",
+      "GRU",
+      "DOH",
+      "NRT"
+     ],
+     "salida": "2027-09-09T13:10",
+     "llegada": "2027-09-11T12:55",
+     "escalas": 2,
+     "minutos": 2145,
+     "horas": 35.8,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 270,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "DOH",
+       "sale_de": null,
+       "minutos": 225,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "GOL",
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "NRT",
+      "LAX",
+      "GRU",
+      "AEP"
+     ],
+     "salida": "2027-10-01T17:20",
+     "llegada": "2027-10-02T17:05",
+     "escalas": 2,
+     "minutos": 2145,
+     "horas": 35.8,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 170,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 510,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 2072,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4143,
+   "por_persona_con_valijas": 2072,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4143.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 4290.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos_valija_sin_confirmar": 0,
+   "desglose": {
+    "buenos_aires_san_pablo": 1138.0,
+    "desde_san_pablo": 3152.0
+   },
+   "ignav_ids": [
+    "6121809f40884ee21ba278584a552910",
+    "263d5438c79763096b7b1af47a1cd805"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "NRT",
+     "salida": "2027-09-09T23:15",
+     "regreso": "2027-10-01T17:25"
+    },
+    "corto": {
+     "origen": "AEP",
+     "destino": "GRU",
+     "salida": "2027-09-09T12:55",
+     "regreso": "2027-10-02T17:05"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "AEP",
+      "GRU",
+      "LAX",
+      "NRT"
+     ],
+     "salida": "2027-09-09T12:55",
+     "llegada": "2027-09-11T16:30",
+     "escalas": 2,
+     "minutos": 2375,
+     "horas": 39.6,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 455,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 360,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Latam Airlines Brasil",
+      "Qatar Airways For Latam Airlines Group"
+     ],
+     "ruta": [
+      "NRT",
+      "DOH",
+      "GRU",
+      "AEP"
+     ],
+     "salida": "2027-10-01T17:25",
+     "llegada": "2027-10-02T20:00",
+     "escalas": 2,
+     "minutos": 2315,
+     "horas": 38.6,
+     "paradas": [
+      {
+       "aeropuerto": "DOH",
+       "sale_de": null,
+       "minutos": 155,
+       "noche": true,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 390,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 2145,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4290,
+   "por_persona_con_valijas": 2145,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4290.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 4361.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos_valija_sin_confirmar": 0,
+   "desglose": {
+    "buenos_aires_san_pablo": 1057.0,
+    "desde_san_pablo": 3304.0
+   },
+   "ignav_ids": [
+    "81e8198626216490f2baa2ba7844d34f",
+    "2f52200640c8d1dec86d962c42a9a1d8"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "NRT",
+     "salida": "2027-09-09T23:15",
+     "regreso": "2027-10-01T01:25"
+    },
+    "corto": {
+     "origen": "EZE",
+     "destino": "GRU",
+     "salida": "2027-09-09T16:35",
+     "regreso": "2027-10-02T11:35"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air Canada",
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "EZE",
+      "GRU",
+      "LAX",
+      "NRT"
+     ],
+     "salida": "2027-09-09T16:35",
+     "llegada": "2027-09-11T16:30",
+     "escalas": 2,
+     "minutos": 2155,
+     "horas": 35.9,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 240,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 360,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air Canada",
+      "Qatar Airways For Latam Airlines Group"
+     ],
+     "ruta": [
+      "HND",
+      "DOH",
+      "GRU",
+      "EZE"
+     ],
+     "salida": "2027-10-01T01:25",
+     "llegada": "2027-10-02T14:30",
+     "escalas": 2,
+     "minutos": 2945,
+     "horas": 49.1,
+     "paradas": [
+      {
+       "aeropuerto": "DOH",
+       "sale_de": null,
+       "minutos": 90,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 1110,
+       "noche": true,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 2180,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4361,
+   "por_persona_con_valijas": 2180,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4361.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 4406.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos_valija_sin_confirmar": 0,
+   "desglose": {
+    "buenos_aires_san_pablo": 1057.0,
+    "desde_san_pablo": 3349.0
+   },
+   "ignav_ids": [
+    "ae1b12ff727832abfae8b765507ff918",
+    "2f52200640c8d1dec86d962c42a9a1d8"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "NRT",
+     "salida": "2027-09-09T23:15",
+     "regreso": "2027-10-01T11:05"
+    },
+    "corto": {
+     "origen": "EZE",
+     "destino": "GRU",
+     "salida": "2027-09-09T16:35",
+     "regreso": "2027-10-02T11:35"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air Canada",
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "EZE",
+      "GRU",
+      "LAX",
+      "NRT"
+     ],
+     "salida": "2027-09-09T16:35",
+     "llegada": "2027-09-11T16:30",
+     "escalas": 2,
+     "minutos": 2155,
+     "horas": 35.9,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 240,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 360,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air Canada",
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "JFK",
+      "GRU",
+      "EZE"
+     ],
+     "salida": "2027-10-01T11:05",
+     "llegada": "2027-10-02T14:30",
+     "escalas": 2,
+     "minutos": 2365,
+     "horas": 39.4,
+     "paradas": [
+      {
+       "aeropuerto": "JFK",
+       "sale_de": null,
+       "minutos": 550,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 275,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 2203,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4406,
+   "por_persona_con_valijas": 2203,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4406.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 4483.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos_valija_sin_confirmar": 0,
+   "desglose": {
+    "buenos_aires_san_pablo": 1138.0,
+    "desde_san_pablo": 3345.0
+   },
+   "ignav_ids": [
+    "9395cb73461901a588c21cad24378d26",
+    "263d5438c79763096b7b1af47a1cd805"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "NRT",
+     "salida": "2027-09-09T20:30",
+     "regreso": "2027-10-01T17:25"
+    },
+    "corto": {
+     "origen": "AEP",
+     "destino": "GRU",
+     "salida": "2027-09-09T12:55",
+     "regreso": "2027-10-02T17:05"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Latam Airlines Brasil",
+      "Qatar Airways For Latam Airlines Group"
+     ],
+     "ruta": [
+      "AEP",
+      "GRU",
+      "DOH",
+      "NRT"
+     ],
+     "salida": "2027-09-09T12:55",
+     "llegada": "2027-09-11T12:55",
+     "escalas": 2,
+     "minutos": 2160,
+     "horas": 36.0,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 290,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "DOH",
+       "sale_de": null,
+       "minutos": 225,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Latam Airlines Brasil",
+      "Qatar Airways For Latam Airlines Group"
+     ],
+     "ruta": [
+      "NRT",
+      "DOH",
+      "GRU",
+      "AEP"
+     ],
+     "salida": "2027-10-01T17:25",
+     "llegada": "2027-10-02T20:00",
+     "escalas": 2,
+     "minutos": 2315,
+     "horas": 38.6,
+     "paradas": [
+      {
+       "aeropuerto": "DOH",
+       "sale_de": null,
+       "minutos": 155,
+       "noche": true,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 390,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 2242,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4483,
+   "por_persona_con_valijas": 2242,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4483.0
+   }
+  },
+  {
+   "tipo": "ida_y_vuelta",
+   "fuente": "ignav",
+   "ignav_id": "d604c534aa9b18aa59c70ab254735c7e",
+   "precio_total": 4884.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos": [
+    {
+     "aerolineas": [
+      "Latam Airlines Brasil",
+      "Qatar Airways For Latam Airlines Group"
+     ],
+     "ruta": [
+      "AEP",
+      "GRU",
+      "DOH",
+      "KIX"
+     ],
+     "salida": "2027-09-12T21:45",
+     "llegada": "2027-09-14T17:25",
+     "escalas": 2,
+     "horas": 31.7,
+     "minutos": 1900,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 90,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "DOH",
+       "sale_de": null,
+       "minutos": 220,
+       "noche": true,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Group"
+     ],
+     "ruta": [
+      "KIX",
+      "LAX",
+      "SCL",
+      "EZE"
+     ],
+     "salida": "2027-10-04T17:45",
+     "llegada": "2027-10-05T10:30",
+     "escalas": 2,
+     "horas": 28.8,
+     "minutos": 1725,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 175,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "SCL",
+       "sale_de": null,
+       "minutos": 175,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 2442,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4884,
+   "por_persona_con_valijas": 2442,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4884.0
+   }
+  },
+  {
+   "tipo": "ida_y_vuelta",
+   "fuente": "ignav",
+   "ignav_id": "750e4243291d9b5d1afece6f6351b69e",
+   "precio_total": 4884.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos": [
+    {
+     "aerolineas": [
+      "Latam Airlines Brasil",
+      "Qatar Airways For Latam Airlines Group"
+     ],
+     "ruta": [
+      "AEP",
+      "GRU",
+      "DOH",
+      "KIX"
+     ],
+     "salida": "2027-09-12T18:20",
+     "llegada": "2027-09-14T17:25",
+     "escalas": 2,
+     "horas": 35.1,
+     "minutos": 2105,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 295,
+       "noche": true,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "DOH",
+       "sale_de": null,
+       "minutos": 220,
+       "noche": true,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Group"
+     ],
+     "ruta": [
+      "KIX",
+      "LAX",
+      "SCL",
+      "EZE"
+     ],
+     "salida": "2027-10-04T17:45",
+     "llegada": "2027-10-05T10:30",
+     "escalas": 2,
+     "horas": 28.8,
+     "minutos": 1725,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 175,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "SCL",
+       "sale_de": null,
+       "minutos": 175,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 2442,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4884,
+   "por_persona_con_valijas": 2442,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4884.0
+   }
+  },
+  {
+   "tipo": "ida_y_vuelta",
+   "fuente": "ignav",
+   "ignav_id": "2fe1b3729f6d6a4764423697c6a9da54",
+   "precio_total": 4884.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos": [
+    {
+     "aerolineas": [
+      "Latam Airlines Brasil",
+      "Qatar Airways For Latam Airlines Group"
+     ],
+     "ruta": [
+      "AEP",
+      "GRU",
+      "DOH",
+      "KIX"
+     ],
+     "salida": "2027-09-12T21:45",
+     "llegada": "2027-09-14T17:25",
+     "escalas": 2,
+     "horas": 31.7,
+     "minutos": 1900,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 90,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "DOH",
+       "sale_de": null,
+       "minutos": 220,
+       "noche": true,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Group"
+     ],
+     "ruta": [
+      "KIX",
+      "LAX",
+      "SCL",
+      "AEP"
+     ],
+     "salida": "2027-10-04T17:45",
+     "llegada": "2027-10-05T14:40",
+     "escalas": 2,
+     "horas": 32.9,
+     "minutos": 1975,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 175,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "SCL",
+       "sale_de": null,
+       "minutos": 413,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 2442,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4884,
+   "por_persona_con_valijas": 2442,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4884.0
+   }
+  },
+  {
+   "tipo": "ida_y_vuelta",
+   "fuente": "ignav",
+   "ignav_id": "6778b96560711b4e47786399f698966e",
+   "precio_total": 4884.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos": [
+    {
+     "aerolineas": [
+      "Latam Airlines Brasil",
+      "Qatar Airways For Latam Airlines Group"
+     ],
+     "ruta": [
+      "AEP",
+      "GRU",
+      "DOH",
+      "KIX"
+     ],
+     "salida": "2027-09-12T21:45",
+     "llegada": "2027-09-14T17:25",
+     "escalas": 2,
+     "horas": 31.7,
+     "minutos": 1900,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 90,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "DOH",
+       "sale_de": null,
+       "minutos": 220,
+       "noche": true,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Peru"
+     ],
+     "ruta": [
+      "KIX",
+      "LAX",
+      "LIM",
+      "AEP"
+     ],
+     "salida": "2027-10-04T17:45",
+     "llegada": "2027-10-05T16:00",
+     "escalas": 2,
+     "horas": 34.2,
+     "minutos": 2055,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 565,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "LIM",
+       "sale_de": null,
+       "minutos": 85,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 2442,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4884,
+   "por_persona_con_valijas": 2442,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4884.0
+   }
+  },
+  {
+   "tipo": "ida_y_vuelta",
+   "fuente": "ignav",
+   "ignav_id": "88d11aaa02d8f3d8d292bf6b10087851",
+   "precio_total": 4884.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos": [
+    {
+     "aerolineas": [
+      "Latam Airlines Brasil",
+      "Qatar Airways For Latam Airlines Group"
+     ],
+     "ruta": [
+      "AEP",
+      "GRU",
+      "DOH",
+      "KIX"
+     ],
+     "salida": "2027-09-12T18:20",
+     "llegada": "2027-09-14T17:25",
+     "escalas": 2,
+     "horas": 35.1,
+     "minutos": 2105,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 295,
+       "noche": true,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "DOH",
+       "sale_de": null,
+       "minutos": 220,
+       "noche": true,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Group"
+     ],
+     "ruta": [
+      "KIX",
+      "LAX",
+      "SCL",
+      "AEP"
+     ],
+     "salida": "2027-10-04T17:45",
+     "llegada": "2027-10-05T14:40",
+     "escalas": 2,
+     "horas": 32.9,
+     "minutos": 1975,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 175,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "SCL",
+       "sale_de": null,
+       "minutos": 413,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 2442,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4884,
+   "por_persona_con_valijas": 2442,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4884.0
+   }
+  },
+  {
+   "tipo": "ida_y_vuelta",
+   "fuente": "ignav",
+   "ignav_id": "a9fbb7f370462ae603a94bd57d5393fd",
+   "precio_total": 4891.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos": [
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Peru"
+     ],
+     "ruta": [
+      "AEP",
+      "LIM",
+      "LAX",
+      "KIX"
+     ],
+     "salida": "2027-09-12T20:05",
+     "llegada": "2027-09-14T18:45",
+     "escalas": 2,
+     "horas": 34.7,
+     "minutos": 2080,
+     "paradas": [
+      {
+       "aeropuerto": "LIM",
+       "sale_de": null,
+       "minutos": 115,
+       "noche": true,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 430,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Latam Airlines Brasil",
+      "Qatar Airways For Latam Airlines Group"
+     ],
+     "ruta": [
+      "KIX",
+      "DOH",
+      "GRU",
+      "EZE"
+     ],
+     "salida": "2027-10-04T18:55",
+     "llegada": "2027-10-05T16:00",
+     "escalas": 2,
+     "horas": 33.1,
+     "minutos": 1985,
+     "paradas": [
+      {
+       "aeropuerto": "DOH",
+       "sale_de": null,
+       "minutos": 95,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 145,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 2446,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4891,
+   "por_persona_con_valijas": 2446,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 34038.0
+   }
+  },
+  {
+   "tipo": "ida_y_vuelta",
+   "fuente": "ignav",
+   "ignav_id": "4fc527bc3c35f0afcd8335c5d2b1f730",
+   "precio_total": 4891.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos": [
+    {
+     "aerolineas": [
+      "Japan Airlines For Latam Airlines Group",
+      "Latam Airlines Group"
+     ],
+     "ruta": [
+      "EZE",
+      "SCL",
+      "LAX",
+      "KIX"
+     ],
+     "salida": "2027-09-12T19:20",
+     "llegada": "2027-09-14T18:45",
+     "escalas": 2,
+     "horas": 35.4,
+     "minutos": 2125,
+     "paradas": [
+      {
+       "aeropuerto": "SCL",
+       "sale_de": null,
+       "minutos": 109,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 495,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Latam Airlines Brasil",
+      "Qatar Airways For Latam Airlines Group"
+     ],
+     "ruta": [
+      "KIX",
+      "DOH",
+      "GRU",
+      "EZE"
+     ],
+     "salida": "2027-10-04T18:55",
+     "llegada": "2027-10-05T16:00",
+     "escalas": 2,
+     "horas": 33.1,
+     "minutos": 1985,
+     "paradas": [
+      {
+       "aeropuerto": "DOH",
+       "sale_de": null,
+       "minutos": 95,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 145,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 2446,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4891,
+   "por_persona_con_valijas": 2446,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 34038.0
+   }
+  },
+  {
+   "tipo": "ida_y_vuelta",
+   "fuente": "ignav",
+   "ignav_id": "472d0f20530949c066ae9f7392eda7f5",
+   "precio_total": 4956.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos": [
+    {
+     "aerolineas": [
+      "American",
+      "Japan Airlines"
+     ],
+     "ruta": [
+      "EZE",
+      "MIA",
+      "LAX",
+      "KIX"
+     ],
+     "salida": "2027-09-12T22:20",
+     "llegada": "2027-09-14T18:45",
+     "escalas": 2,
+     "horas": 32.4,
+     "minutos": 1945,
+     "paradas": [
+      {
+       "aeropuerto": "MIA",
+       "sale_de": null,
+       "minutos": 205,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 140,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "American",
+      "Japan Airlines"
+     ],
+     "ruta": [
+      "ITM",
+      "HND",
+      "JFK",
+      "EZE"
+     ],
+     "salida": "2027-10-04T08:25",
+     "llegada": "2027-10-05T08:00",
+     "escalas": 2,
+     "horas": 35.6,
+     "minutos": 2135,
+     "paradas": [
+      {
+       "aeropuerto": "HND",
+       "sale_de": null,
+       "minutos": 90,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "JFK",
+       "sale_de": null,
+       "minutos": 555,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 2478,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4956,
+   "por_persona_con_valijas": 2478,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4956.0
+   }
+  },
+  {
+   "tipo": "ida_y_vuelta",
+   "fuente": "ignav",
+   "ignav_id": "542a0fc2c0e5351a8cc5d12cd0856319",
+   "precio_total": 4956.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos": [
+    {
+     "aerolineas": [
+      "American",
+      "Japan Airlines"
+     ],
+     "ruta": [
+      "EZE",
+      "JFK",
+      "LAX",
+      "KIX"
+     ],
+     "salida": "2027-09-12T21:10",
+     "llegada": "2027-09-14T18:45",
+     "escalas": 2,
+     "horas": 33.6,
+     "minutos": 2015,
+     "paradas": [
+      {
+       "aeropuerto": "JFK",
+       "sale_de": null,
+       "minutos": 90,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 215,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "American",
+      "Japan Airlines"
+     ],
+     "ruta": [
+      "ITM",
+      "HND",
+      "JFK",
+      "EZE"
+     ],
+     "salida": "2027-10-04T08:25",
+     "llegada": "2027-10-05T08:00",
+     "escalas": 2,
+     "horas": 35.6,
+     "minutos": 2135,
+     "paradas": [
+      {
+       "aeropuerto": "HND",
+       "sale_de": null,
+       "minutos": 90,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "JFK",
+       "sale_de": null,
+       "minutos": 555,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 2478,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4956,
+   "por_persona_con_valijas": 2478,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4956.0
+   }
+  },
+  {
+   "tipo": "ida_y_vuelta",
+   "fuente": "ignav",
+   "ignav_id": "6a1824cd4d0f775b464099396075c634",
+   "precio_total": 4959.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "incluida",
+   "tramos": [
+    {
+     "aerolineas": [
+      "American",
+      "Japan Airlines"
+     ],
+     "ruta": [
+      "EZE",
+      "JFK",
+      "HND",
+      "ITM"
+     ],
+     "salida": "2027-09-12T21:10",
+     "llegada": "2027-09-14T19:10",
+     "escalas": 2,
+     "horas": 34.0,
+     "minutos": 2040,
+     "paradas": [
+      {
+       "aeropuerto": "JFK",
+       "sale_de": null,
+       "minutos": 210,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "HND",
+       "sale_de": null,
+       "minutos": 245,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "American",
+      "Japan Airlines"
+     ],
+     "ruta": [
+      "ITM",
+      "HND",
+      "JFK",
+      "EZE"
+     ],
+     "salida": "2027-10-04T08:25",
+     "llegada": "2027-10-05T08:00",
+     "escalas": 2,
+     "horas": 35.6,
+     "minutos": 2135,
+     "paradas": [
+      {
+       "aeropuerto": "HND",
+       "sale_de": null,
+       "minutos": 90,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "JFK",
+       "sale_de": null,
+       "minutos": 555,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 2480,
+   "valijas_estimadas": 0,
+   "precio_con_valijas": 4959,
+   "por_persona_con_valijas": 2480,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 4959.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 5840.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "sin_confirmar",
+   "tramos_valija_sin_confirmar": 2,
+   "desglose": {
+    "buenos_aires_san_pablo": 1138.0,
+    "desde_san_pablo": 4702.0
+   },
+   "ignav_ids": [
+    "d986af8cd3522d168a268482000dc37a",
+    "c8998d6df0308e564366fa5a01c57c4c"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T14:40",
+     "regreso": "2027-10-01T08:50"
+    },
+    "corto": {
+     "origen": "EZE",
+     "destino": "GRU",
+     "salida": "2027-09-09T02:05",
+     "regreso": "2027-10-02T13:00"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "EZE",
+      "GRU",
+      "CDG",
+      "HND"
+     ],
+     "salida": "2027-09-09T02:05",
+     "llegada": "2027-09-11T08:55",
+     "escalas": 2,
+     "minutos": 2570,
+     "horas": 42.8,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 590,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 340,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "CDG",
+      "GRU",
+      "EZE"
+     ],
+     "salida": "2027-10-01T08:50",
+     "llegada": "2027-10-02T16:00",
+     "escalas": 2,
+     "minutos": 2590,
+     "horas": 43.2,
+     "paradas": [
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 425,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 405,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 2920,
+   "valijas_estimadas": 320,
+   "precio_con_valijas": 6160,
+   "por_persona_con_valijas": 3080,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 5840.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 5863.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "sin_confirmar",
+   "tramos_valija_sin_confirmar": 2,
+   "desglose": {
+    "buenos_aires_san_pablo": 1138.0,
+    "desde_san_pablo": 4725.0
+   },
+   "ignav_ids": [
+    "f09d8cd806b5a8408c05924cb9467772",
+    "c8998d6df0308e564366fa5a01c57c4c"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T14:40",
+     "regreso": "2027-10-01T08:50"
+    },
+    "corto": {
+     "origen": "EZE",
+     "destino": "GRU",
+     "salida": "2027-09-09T02:05",
+     "regreso": "2027-10-02T13:00"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "EZE",
+      "GRU",
+      "CDG",
+      "HND"
+     ],
+     "salida": "2027-09-09T02:05",
+     "llegada": "2027-09-11T19:25",
+     "escalas": 2,
+     "minutos": 3200,
+     "horas": 53.3,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 590,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 940,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "CDG",
+      "GRU",
+      "EZE"
+     ],
+     "salida": "2027-10-01T08:50",
+     "llegada": "2027-10-02T16:00",
+     "escalas": 2,
+     "minutos": 2590,
+     "horas": 43.2,
+     "paradas": [
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 425,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 405,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 2932,
+   "valijas_estimadas": 320,
+   "precio_con_valijas": 6183,
+   "por_persona_con_valijas": 3092,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 5863.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 5884.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "sin_confirmar",
+   "tramos_valija_sin_confirmar": 2,
+   "desglose": {
+    "buenos_aires_san_pablo": 1138.0,
+    "desde_san_pablo": 4746.0
+   },
+   "ignav_ids": [
+    "8f401f8eb2a7196c8c88fee16a4a1de3",
+    "c8998d6df0308e564366fa5a01c57c4c"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T14:40",
+     "regreso": "2027-10-01T08:50"
+    },
+    "corto": {
+     "origen": "EZE",
+     "destino": "GRU",
+     "salida": "2027-09-09T02:05",
+     "regreso": "2027-10-02T13:00"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "EZE",
+      "GRU",
+      "CDG",
+      "HND"
+     ],
+     "salida": "2027-09-09T02:05",
+     "llegada": "2027-09-11T05:55",
+     "escalas": 2,
+     "minutos": 2390,
+     "horas": 39.8,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 590,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 160,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "CDG",
+      "GRU",
+      "EZE"
+     ],
+     "salida": "2027-10-01T08:50",
+     "llegada": "2027-10-02T16:00",
+     "escalas": 2,
+     "minutos": 2590,
+     "horas": 43.2,
+     "paradas": [
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 425,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 405,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 2942,
+   "valijas_estimadas": 320,
+   "precio_con_valijas": 6204,
+   "por_persona_con_valijas": 3102,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 5884.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 5918.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "sin_confirmar",
+   "tramos_valija_sin_confirmar": 2,
+   "desglose": {
+    "buenos_aires_san_pablo": 1138.0,
+    "desde_san_pablo": 4780.0
+   },
+   "ignav_ids": [
+    "04832c9c537ff90d77ef5a683711b93d",
+    "bd873764d00b9ebf64daa559bbc8faa4"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T14:40",
+     "regreso": "2027-10-01T00:05"
+    },
+    "corto": {
+     "origen": "EZE",
+     "destino": "GRU",
+     "salida": "2027-09-09T02:05",
+     "regreso": "2027-10-02T07:35"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "EZE",
+      "GRU",
+      "CDG",
+      "HND"
+     ],
+     "salida": "2027-09-09T02:05",
+     "llegada": "2027-09-11T08:55",
+     "escalas": 2,
+     "minutos": 2570,
+     "horas": 42.8,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 590,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 340,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "CDG",
+      "GRU",
+      "AEP"
+     ],
+     "salida": "2027-10-01T00:05",
+     "llegada": "2027-10-02T10:30",
+     "escalas": 2,
+     "minutos": 2785,
+     "horas": 46.4,
+     "paradas": [
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 155,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 855,
+       "noche": true,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 2959,
+   "valijas_estimadas": 320,
+   "precio_con_valijas": 6238,
+   "por_persona_con_valijas": 3119,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 5918.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 5941.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "sin_confirmar",
+   "tramos_valija_sin_confirmar": 2,
+   "desglose": {
+    "buenos_aires_san_pablo": 1138.0,
+    "desde_san_pablo": 4803.0
+   },
+   "ignav_ids": [
+    "20d46ba4121df19835a21fccd5f197aa",
+    "bd873764d00b9ebf64daa559bbc8faa4"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T14:40",
+     "regreso": "2027-10-01T00:05"
+    },
+    "corto": {
+     "origen": "EZE",
+     "destino": "GRU",
+     "salida": "2027-09-09T02:05",
+     "regreso": "2027-10-02T07:35"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "EZE",
+      "GRU",
+      "CDG",
+      "HND"
+     ],
+     "salida": "2027-09-09T02:05",
+     "llegada": "2027-09-11T19:25",
+     "escalas": 2,
+     "minutos": 3200,
+     "horas": 53.3,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 590,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 940,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "CDG",
+      "GRU",
+      "AEP"
+     ],
+     "salida": "2027-10-01T00:05",
+     "llegada": "2027-10-02T10:30",
+     "escalas": 2,
+     "minutos": 2785,
+     "horas": 46.4,
+     "paradas": [
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 155,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 855,
+       "noche": true,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 2970,
+   "valijas_estimadas": 320,
+   "precio_con_valijas": 6261,
+   "por_persona_con_valijas": 3130,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 5941.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 5950.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "sin_confirmar",
+   "tramos_valija_sin_confirmar": 2,
+   "desglose": {
+    "buenos_aires_san_pablo": 1138.0,
+    "desde_san_pablo": 4812.0
+   },
+   "ignav_ids": [
+    "7986b8c5d4437d280899b0b693c56140",
+    "e09187576473e2280c2a7cd4d64b0ff2"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T19:35",
+     "regreso": "2027-10-01T08:50"
+    },
+    "corto": {
+     "origen": "AEP",
+     "destino": "GRU",
+     "salida": "2027-09-09T11:45",
+     "regreso": "2027-10-02T13:00"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "AEP",
+      "GRU",
+      "CDG",
+      "HND"
+     ],
+     "salida": "2027-09-09T11:45",
+     "llegada": "2027-09-11T19:25",
+     "escalas": 2,
+     "minutos": 2620,
+     "horas": 43.7,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 305,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 650,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "CDG",
+      "GRU",
+      "EZE"
+     ],
+     "salida": "2027-10-01T08:50",
+     "llegada": "2027-10-02T16:00",
+     "escalas": 2,
+     "minutos": 2590,
+     "horas": 43.2,
+     "paradas": [
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 425,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 405,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 2975,
+   "valijas_estimadas": 320,
+   "precio_con_valijas": 6270,
+   "por_persona_con_valijas": 3135,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 5950.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 5962.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "sin_confirmar",
+   "tramos_valija_sin_confirmar": 2,
+   "desglose": {
+    "buenos_aires_san_pablo": 1138.0,
+    "desde_san_pablo": 4824.0
+   },
+   "ignav_ids": [
+    "90696b098f6b3e01cdfa253254b730de",
+    "bd873764d00b9ebf64daa559bbc8faa4"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T14:40",
+     "regreso": "2027-10-01T00:05"
+    },
+    "corto": {
+     "origen": "EZE",
+     "destino": "GRU",
+     "salida": "2027-09-09T02:05",
+     "regreso": "2027-10-02T07:35"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "EZE",
+      "GRU",
+      "CDG",
+      "HND"
+     ],
+     "salida": "2027-09-09T02:05",
+     "llegada": "2027-09-11T05:55",
+     "escalas": 2,
+     "minutos": 2390,
+     "horas": 39.8,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 590,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 160,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "CDG",
+      "GRU",
+      "AEP"
+     ],
+     "salida": "2027-10-01T00:05",
+     "llegada": "2027-10-02T10:30",
+     "escalas": 2,
+     "minutos": 2785,
+     "horas": 46.4,
+     "paradas": [
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 155,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 855,
+       "noche": true,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 2981,
+   "valijas_estimadas": 320,
+   "precio_con_valijas": 6282,
+   "por_persona_con_valijas": 3141,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 5962.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 5993.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "sin_confirmar",
+   "tramos_valija_sin_confirmar": 2,
+   "desglose": {
+    "buenos_aires_san_pablo": 1138.0,
+    "desde_san_pablo": 4855.0
+   },
+   "ignav_ids": [
+    "59002cd84c9e1ac1e5c0a978af2a7392",
+    "c8998d6df0308e564366fa5a01c57c4c"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T14:40",
+     "regreso": "2027-10-01T00:05"
+    },
+    "corto": {
+     "origen": "EZE",
+     "destino": "GRU",
+     "salida": "2027-09-09T02:05",
+     "regreso": "2027-10-02T13:00"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "EZE",
+      "GRU",
+      "CDG",
+      "HND"
+     ],
+     "salida": "2027-09-09T02:05",
+     "llegada": "2027-09-11T08:55",
+     "escalas": 2,
+     "minutos": 2570,
+     "horas": 42.8,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 590,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 340,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "CDG",
+      "GRU",
+      "EZE"
+     ],
+     "salida": "2027-10-01T00:05",
+     "llegada": "2027-10-02T16:00",
+     "escalas": 2,
+     "minutos": 3115,
+     "horas": 51.9,
+     "paradas": [
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 935,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 405,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 2996,
+   "valijas_estimadas": 320,
+   "precio_con_valijas": 6313,
+   "por_persona_con_valijas": 3156,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 5993.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 6017.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "sin_confirmar",
+   "tramos_valija_sin_confirmar": 2,
+   "desglose": {
+    "buenos_aires_san_pablo": 1138.0,
+    "desde_san_pablo": 4879.0
+   },
+   "ignav_ids": [
+    "d40a4ba16107995ec5228a5e5b45a98f",
+    "c8998d6df0308e564366fa5a01c57c4c"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T14:40",
+     "regreso": "2027-10-01T00:05"
+    },
+    "corto": {
+     "origen": "EZE",
+     "destino": "GRU",
+     "salida": "2027-09-09T02:05",
+     "regreso": "2027-10-02T13:00"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "EZE",
+      "GRU",
+      "CDG",
+      "HND"
+     ],
+     "salida": "2027-09-09T02:05",
+     "llegada": "2027-09-11T19:25",
+     "escalas": 2,
+     "minutos": 3200,
+     "horas": 53.3,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 590,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 940,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "CDG",
+      "GRU",
+      "EZE"
+     ],
+     "salida": "2027-10-01T00:05",
+     "llegada": "2027-10-02T16:00",
+     "escalas": 2,
+     "minutos": 3115,
+     "horas": 51.9,
+     "paradas": [
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 935,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 405,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 3008,
+   "valijas_estimadas": 320,
+   "precio_con_valijas": 6337,
+   "por_persona_con_valijas": 3168,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 6017.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 6028.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "sin_confirmar",
+   "tramos_valija_sin_confirmar": 2,
+   "desglose": {
+    "buenos_aires_san_pablo": 1138.0,
+    "desde_san_pablo": 4890.0
+   },
+   "ignav_ids": [
+    "defa4fe45bc8395920f91d66cc0ddaa6",
+    "33d78c997fa607b6886aad801468bb11"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T19:35",
+     "regreso": "2027-10-01T00:05"
+    },
+    "corto": {
+     "origen": "AEP",
+     "destino": "GRU",
+     "salida": "2027-09-09T11:45",
+     "regreso": "2027-10-02T07:35"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "AEP",
+      "GRU",
+      "CDG",
+      "HND"
+     ],
+     "salida": "2027-09-09T11:45",
+     "llegada": "2027-09-11T19:25",
+     "escalas": 2,
+     "minutos": 2620,
+     "horas": 43.7,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 305,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 650,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "CDG",
+      "GRU",
+      "AEP"
+     ],
+     "salida": "2027-10-01T00:05",
+     "llegada": "2027-10-02T10:30",
+     "escalas": 2,
+     "minutos": 2785,
+     "horas": 46.4,
+     "paradas": [
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 155,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 855,
+       "noche": true,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 3014,
+   "valijas_estimadas": 320,
+   "precio_con_valijas": 6348,
+   "por_persona_con_valijas": 3174,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 6028.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 6037.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "sin_confirmar",
+   "tramos_valija_sin_confirmar": 2,
+   "desglose": {
+    "buenos_aires_san_pablo": 1138.0,
+    "desde_san_pablo": 4899.0
+   },
+   "ignav_ids": [
+    "31b907be39a5cacdb9cc92180f39e247",
+    "c8998d6df0308e564366fa5a01c57c4c"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T14:40",
+     "regreso": "2027-10-01T00:05"
+    },
+    "corto": {
+     "origen": "EZE",
+     "destino": "GRU",
+     "salida": "2027-09-09T02:05",
+     "regreso": "2027-10-02T13:00"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "EZE",
+      "GRU",
+      "CDG",
+      "HND"
+     ],
+     "salida": "2027-09-09T02:05",
+     "llegada": "2027-09-11T05:55",
+     "escalas": 2,
+     "minutos": 2390,
+     "horas": 39.8,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 590,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 160,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "CDG",
+      "GRU",
+      "EZE"
+     ],
+     "salida": "2027-10-01T00:05",
+     "llegada": "2027-10-02T16:00",
+     "escalas": 2,
+     "minutos": 3115,
+     "horas": 51.9,
+     "paradas": [
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 935,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 405,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 3018,
+   "valijas_estimadas": 320,
+   "precio_con_valijas": 6357,
+   "por_persona_con_valijas": 3178,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 6037.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 6103.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "sin_confirmar",
+   "tramos_valija_sin_confirmar": 2,
+   "desglose": {
+    "buenos_aires_san_pablo": 1138.0,
+    "desde_san_pablo": 4965.0
+   },
+   "ignav_ids": [
+    "51185889cb055b24f67cc788013c63c6",
+    "e09187576473e2280c2a7cd4d64b0ff2"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T19:35",
+     "regreso": "2027-10-01T00:05"
+    },
+    "corto": {
+     "origen": "AEP",
+     "destino": "GRU",
+     "salida": "2027-09-09T11:45",
+     "regreso": "2027-10-02T13:00"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "AEP",
+      "GRU",
+      "CDG",
+      "HND"
+     ],
+     "salida": "2027-09-09T11:45",
+     "llegada": "2027-09-11T19:25",
+     "escalas": 2,
+     "minutos": 2620,
+     "horas": 43.7,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 305,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 650,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "CDG",
+      "GRU",
+      "EZE"
+     ],
+     "salida": "2027-10-01T00:05",
+     "llegada": "2027-10-02T16:00",
+     "escalas": 2,
+     "minutos": 3115,
+     "horas": 51.9,
+     "paradas": [
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 935,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 405,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 3052,
+   "valijas_estimadas": 320,
+   "precio_con_valijas": 6423,
+   "por_persona_con_valijas": 3212,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 6103.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 6495.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "sin_confirmar",
+   "tramos_valija_sin_confirmar": 2,
+   "desglose": {
+    "buenos_aires_san_pablo": 1138.0,
+    "desde_san_pablo": 5357.0
+   },
+   "ignav_ids": [
+    "dc5a1160ad92810b3ab3cdb7e7f53710",
+    "e09187576473e2280c2a7cd4d64b0ff2"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T19:35",
+     "regreso": "2027-10-01T08:50"
+    },
+    "corto": {
+     "origen": "AEP",
+     "destino": "GRU",
+     "salida": "2027-09-09T11:45",
+     "regreso": "2027-10-02T13:00"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "AEP",
+      "GRU",
+      "CDG",
+      "HND"
+     ],
+     "salida": "2027-09-09T11:45",
+     "llegada": "2027-09-12T05:55",
+     "escalas": 2,
+     "minutos": 3250,
+     "horas": 54.2,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 305,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 1310,
+       "noche": true,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "CDG",
+      "GRU",
+      "EZE"
+     ],
+     "salida": "2027-10-01T08:50",
+     "llegada": "2027-10-02T16:00",
+     "escalas": 2,
+     "minutos": 2590,
+     "horas": 43.2,
+     "paradas": [
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 425,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 405,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 3248,
+   "valijas_estimadas": 320,
+   "precio_con_valijas": 6815,
+   "por_persona_con_valijas": 3408,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 19,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 6495.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 6573.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "sin_confirmar",
+   "tramos_valija_sin_confirmar": 2,
+   "desglose": {
+    "buenos_aires_san_pablo": 1138.0,
+    "desde_san_pablo": 5435.0
+   },
+   "ignav_ids": [
+    "d606269ae15556908511c72c1c0fb9e4",
+    "33d78c997fa607b6886aad801468bb11"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T19:35",
+     "regreso": "2027-10-01T00:05"
+    },
+    "corto": {
+     "origen": "AEP",
+     "destino": "GRU",
+     "salida": "2027-09-09T11:45",
+     "regreso": "2027-10-02T07:35"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "AEP",
+      "GRU",
+      "CDG",
+      "HND"
+     ],
+     "salida": "2027-09-09T11:45",
+     "llegada": "2027-09-12T05:55",
+     "escalas": 2,
+     "minutos": 3250,
+     "horas": 54.2,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 305,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 1310,
+       "noche": true,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "CDG",
+      "GRU",
+      "AEP"
+     ],
+     "salida": "2027-10-01T00:05",
+     "llegada": "2027-10-02T10:30",
+     "escalas": 2,
+     "minutos": 2785,
+     "horas": 46.4,
+     "paradas": [
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 155,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 855,
+       "noche": true,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 3286,
+   "valijas_estimadas": 320,
+   "precio_con_valijas": 6893,
+   "por_persona_con_valijas": 3446,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 19,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 6573.0
+   }
+  },
+  {
+   "tipo": "san_pablo",
+   "fuente": "ignav",
+   "precio_total": 6649.0,
+   "moneda": "USD",
+   "precio_verificado": true,
+   "equipaje": "sin_confirmar",
+   "tramos_valija_sin_confirmar": 2,
+   "desglose": {
+    "buenos_aires_san_pablo": 1138.0,
+    "desde_san_pablo": 5511.0
+   },
+   "ignav_ids": [
+    "0acce3baa8b67b74fe523af1d70bf87c",
+    "e09187576473e2280c2a7cd4d64b0ff2"
+   ],
+   "partes": {
+    "largo": {
+     "origen": "GRU",
+     "destino": "HND",
+     "salida": "2027-09-09T19:35",
+     "regreso": "2027-10-01T00:05"
+    },
+    "corto": {
+     "origen": "AEP",
+     "destino": "GRU",
+     "salida": "2027-09-09T11:45",
+     "regreso": "2027-10-02T13:00"
+    }
+   },
+   "avisos": [
+    "Son 2 pasajes separados: si perdés la conexión, la aerolínea no tiene por qué protegerte."
+   ],
+   "tramos": [
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "AEP",
+      "GRU",
+      "CDG",
+      "HND"
+     ],
+     "salida": "2027-09-09T11:45",
+     "llegada": "2027-09-12T05:55",
+     "escalas": 2,
+     "minutos": 3250,
+     "horas": 54.2,
+     "paradas": [
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 305,
+       "noche": false,
+       "cambio_pasaje": true
+      },
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 1310,
+       "noche": true,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "Air France",
+      "Latam Airlines Brasil"
+     ],
+     "ruta": [
+      "HND",
+      "CDG",
+      "GRU",
+      "EZE"
+     ],
+     "salida": "2027-10-01T00:05",
+     "llegada": "2027-10-02T16:00",
+     "escalas": 2,
+     "minutos": 3115,
+     "horas": 51.9,
+     "paradas": [
+      {
+       "aeropuerto": "CDG",
+       "sale_de": null,
+       "minutos": 935,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "GRU",
+       "sale_de": null,
+       "minutos": 405,
+       "noche": false,
+       "cambio_pasaje": true
+      }
+     ]
+    }
+   ],
+   "por_persona": 3324,
+   "valijas_estimadas": 320,
+   "precio_con_valijas": 6969,
+   "por_persona_con_valijas": 3484,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 19,
+   "confianza": "verificado",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "ignav": 6649.0
+   }
+  },
+  {
+   "tipo": "open_jaw",
+   "fuente": "serpapi",
+   "precio_total": 6703,
+   "moneda": "USD",
+   "precio_verificado": false,
+   "equipaje": "sin_confirmar",
+   "tramos": [
+    {
+     "aerolineas": [
+      "United"
+     ],
+     "ruta": [
+      "EZE",
+      "IAH",
+      "NRT"
+     ],
+     "salida": "2027-09-12T21:00",
+     "llegada": "2027-09-14T14:00",
+     "escalas": 1,
+     "horas": 29.0,
+     "minutos": 1740,
+     "paradas": [
+      {
+       "aeropuerto": "IAH",
+       "sale_de": null,
+       "minutos": 295,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "United"
+     ],
+     "ruta": [
+      "KIX",
+      "SFO",
+      "IAH",
+      "EZE"
+     ],
+     "salida": "2027-10-04T16:55",
+     "llegada": "2027-10-05T08:00",
+     "escalas": 2,
+     "horas": 27.1,
+     "minutos": 1625,
+     "paradas": [
+      {
+       "aeropuerto": "SFO",
+       "sale_de": null,
+       "minutos": 88,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "IAH",
+       "sale_de": null,
+       "minutos": 97,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 3352,
+   "valijas_estimadas": 320,
+   "precio_con_valijas": 7023,
+   "por_persona_con_valijas": 3512,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "google",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "serpapi": 6703
+   }
+  },
+  {
+   "tipo": "open_jaw",
+   "fuente": "serpapi",
+   "precio_total": 9562,
+   "moneda": "USD",
+   "precio_verificado": false,
+   "equipaje": "sin_confirmar",
+   "tramos": [
+    {
+     "aerolineas": [
+      "United"
+     ],
+     "ruta": [
+      "EZE",
+      "IAH",
+      "NRT"
+     ],
+     "salida": "2027-09-12T21:00",
+     "llegada": "2027-09-14T14:00",
+     "escalas": 1,
+     "horas": 29.0,
+     "minutos": 1740,
+     "paradas": [
+      {
+       "aeropuerto": "IAH",
+       "sale_de": null,
+       "minutos": 295,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "ANA",
+      "United"
+     ],
+     "ruta": [
+      "ITM",
+      "NRT",
+      "IAH",
+      "EZE"
+     ],
+     "salida": "2027-10-04T14:00",
+     "llegada": "2027-10-05T08:00",
+     "escalas": 2,
+     "horas": 30.0,
+     "minutos": 1800,
+     "paradas": [
+      {
+       "aeropuerto": "NRT",
+       "sale_de": null,
+       "minutos": 90,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "IAH",
+       "sale_de": null,
+       "minutos": 320,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 4781,
+   "valijas_estimadas": 320,
+   "precio_con_valijas": 9882,
+   "por_persona_con_valijas": 4941,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "google",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "serpapi": 9562
+   }
+  },
+  {
+   "tipo": "open_jaw",
+   "fuente": "serpapi",
+   "precio_total": 29359,
+   "moneda": "USD",
+   "precio_verificado": false,
+   "equipaje": "sin_confirmar",
+   "tramos": [
+    {
+     "aerolineas": [
+      "United"
+     ],
+     "ruta": [
+      "EZE",
+      "IAH",
+      "NRT"
+     ],
+     "salida": "2027-09-12T21:00",
+     "llegada": "2027-09-14T14:00",
+     "escalas": 1,
+     "horas": 29.0,
+     "minutos": 1740,
+     "paradas": [
+      {
+       "aeropuerto": "IAH",
+       "sale_de": null,
+       "minutos": 295,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "JAL",
+      "LATAM"
+     ],
+     "ruta": [
+      "KIX",
+      "LAX",
+      "SCL",
+      "EZE"
+     ],
+     "salida": "2027-10-04T17:45",
+     "llegada": "2027-10-05T10:30",
+     "escalas": 2,
+     "horas": 28.8,
+     "minutos": 1725,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 175,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "SCL",
+       "sale_de": null,
+       "minutos": 175,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 14680,
+   "valijas_estimadas": 320,
+   "precio_con_valijas": 29679,
+   "por_persona_con_valijas": 14840,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "google",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "serpapi": 29359
+   }
+  },
+  {
+   "tipo": "open_jaw",
+   "fuente": "serpapi",
+   "precio_total": 29359,
+   "moneda": "USD",
+   "precio_verificado": false,
+   "equipaje": "sin_confirmar",
+   "tramos": [
+    {
+     "aerolineas": [
+      "United"
+     ],
+     "ruta": [
+      "EZE",
+      "IAH",
+      "NRT"
+     ],
+     "salida": "2027-09-12T21:00",
+     "llegada": "2027-09-14T14:00",
+     "escalas": 1,
+     "horas": 29.0,
+     "minutos": 1740,
+     "paradas": [
+      {
+       "aeropuerto": "IAH",
+       "sale_de": null,
+       "minutos": 295,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    },
+    {
+     "aerolineas": [
+      "JAL",
+      "LATAM"
+     ],
+     "ruta": [
+      "KIX",
+      "LAX",
+      "SCL",
+      "AEP"
+     ],
+     "salida": "2027-10-04T17:45",
+     "llegada": "2027-10-05T14:40",
+     "escalas": 2,
+     "horas": 32.9,
+     "minutos": 1975,
+     "paradas": [
+      {
+       "aeropuerto": "LAX",
+       "sale_de": null,
+       "minutos": 175,
+       "noche": false,
+       "cambio_pasaje": false
+      },
+      {
+       "aeropuerto": "SCL",
+       "sale_de": null,
+       "minutos": 413,
+       "noche": false,
+       "cambio_pasaje": false
+      }
+     ]
+    }
+   ],
+   "por_persona": 14680,
+   "valijas_estimadas": 320,
+   "precio_con_valijas": 29679,
+   "por_persona_con_valijas": 14840,
+   "categoria": "🔴 todavía caro",
+   "dias_en_japon": 20,
+   "confianza": "google",
+   "confiable": true,
+   "excede_limites": null,
+   "precios_por_fuente": {
+    "serpapi": 29359
+   }
+  }
+ ],
+ "descartes": {
+  "más de 36 h en un tramo": 67
+ },
+ "san_pablo": [
+  {
+   "salida": "2027-09-09",
+   "regreso": "2027-10-01",
+   "destino": "TYO",
+   "mejor_desde_san_pablo": 2539.0,
+   "mejor_desde_buenos_aires": 4033.0,
+   "tramo_corto": 1057.0,
+   "total": 3596.0,
+   "validas": 31,
+   "mejor_descartada": null
+  }
+ ],
+ "pedidos": [],
+ "consultas_hechas": [
+  "calendario BUE-TYO 2027-04 21d",
+  "calendario BUE-OSA 2027-04 21d",
+  "calendario BUE-TYO 2027-07 22d",
+  "exacta BUE-OSA 2027-09-12 2027-10-04",
+  "exacta GRU-TYO 2027-09-09 2027-10-01",
+  "link 7120b145385ef558adc05a0a50d5cd9e+2f52200640c8d1dec86d962c42a9a1d8",
+  "serpapi BUE-TYO 2027-06-02 2027-06-25",
+  "serpapi open-jaw 2027-09-12 2027-10-04",
+  "serpapi BUE-OSA 2027-09-12 2027-10-04"
+ ],
+ "errores": [],
+ "cupo": {
+  "ignav": {
+   "gastadas_hoy": 8,
+   "disponibles_hoy": 1,
+   "total": 303
+  },
+  "serpapi": {
+   "gastadas_hoy": 4,
+   "disponibles_hoy": 2,
+   "total": 264
+  },
+  "stopover": {
+   "gastadas_hoy": 0,
+   "disponibles_hoy": 60,
+   "total": 39
+  }
+ }
+}
